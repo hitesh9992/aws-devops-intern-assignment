@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My AWS DevOps Intern Page</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #232526 0%, #1c2b39 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+    max-width: 480px;
+    width: 100%;
+    overflow: hidden;
+  }
+  .card-header {
+    background: linear-gradient(135deg, #ff9900 0%, #e88b00 100%);
+    color: #232f3e;
+    padding: 30px 30px 24px;
+    text-align: center;
+  }
+  .card-header h1 {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+  }
+  .card-header p {
+    margin-top: 6px;
+    font-size: 13px;
+    opacity: 0.85;
+  }
+  .badge {
+    display: inline-block;
+    background: #232f3e;
+    color: #ff9900;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+  }
+  .details {
+    padding: 28px 30px 30px;
+  }
+  .row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 15px;
+  }
+  .row:last-child { border-bottom: none; }
+  .label {
+    color: #888;
+    font-weight: 600;
+  }
+  .value {
+    color: #232f3e;
+    font-weight: 600;
+    text-align: right;
+  }
+  .footer {
+    text-align: center;
+    padding: 16px 20px 22px;
+    font-size: 12px;
+    color: #aaa;
+    background: #fafafa;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="card-header">
+      <span class="badge">DEPLOYED ON AWS EC2</span>
+      <h1>AWS DevOps Engineer Intern</h1>
+      <p>Hosted with Nginx on Ubuntu EC2</p>
+    </div>
+    <div class="details">
+      <div class="row"><span class="label">Name</span><span class="value">Hitesh Yadav</span></div>
+      <div class="row"><span class="label">College</span><span class="value">Govt. Polytechnic Manesar</span></div>
+      <div class="row"><span class="label">Branch</span><span class="value">Electronics &amp; Communication Engineering</span></div>
+      <div class="row"><span class="label">Email</span><span class="value">hiteshyadav18002@gmail.com</span></div>
+      <div class="row"><span class="label">Date</span><span class="value">09-07-2026</span></div>
+    </div>
+    <div class="footer">Served via Nginx &middot; AWS EC2 (Ubuntu) &middot; Port 80</div>
+  </div>
+</body>
+</html>
